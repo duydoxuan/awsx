@@ -1,0 +1,25 @@
+  # Binaries                                                                                                                                                                                          
+  bin/            
+  *.exe
+  *.exe~
+  *.dll
+  *.so
+  *.dylib
+                                                                                                                                                                                                      
+  # Test binary
+  *.test                                                                                                                                                                                              
+                  
+  # Output of go coverage tool
+  *.out
+
+  # Dependency directories
+  vendor/
+
+  # Go workspace file
+  go.work
+  go.work.sum                                                                                                                                                                                         
+   
+  # Environment                                                                                                                                                                                       
+  .env 
+  # Claude.md
+  CLAUDE.md 
